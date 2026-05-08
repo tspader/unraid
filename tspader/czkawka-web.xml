@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>czkawka-web</Name>
+  <Repository>boonsbane/czkawka-web</Repository>
+  <Registry>https://hub.docker.com/r/boonsbane/czkawka-web/</Registry>
+  <Network>bridge</Network>
+  <Support/>
+  <Project>https://github.com/tspader/czkawka-web</Project>
+  <Overview>A handwritten, minimal, safe web interface for Czkawka. No more terrible VNC interfaces on top of good software.</Overview>
+  <Category>Tools:</Category>
+  <WebUI>http://[IP]:[PORT:3000]</WebUI>
+  <Icon>https://raw.githubusercontent.com/tspader/unraid/main/tspader/images/czkawka.png</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/tspader/unraid/main/tspader/czkawka-web.xml</TemplateURL>
+  <Description>
+No more terrible VNC interfaces on top of good software. This is a handwritten, minimal web interface for Czkawka.
+
+Czkawka is a simple program which detects duplicate files and lets you do what you'd like with them. If you, like me, end up with duplicate media files (one for the torrent client, and one in your media library) and would rather clean it up manually every once in a while rather than make four programs agree on what goes where, try this out.
+
+Since touching your library is inherently frightening, this web UI has some affordances to stop you from nuking your machine:
+- No files can be touched, ever, outside of the mount point (it won't delete your base Unraid system)
+- After selecting directories to scan, only those directories can be mutated
+- If files change between when you scan and when you try to delete, it'll rescan first
+  </Description>
+  <Config Name="WebUI Port" Target="3000" Default="3000" Mode="tcp" Description="Host port for web UI" Type="Port" Display="always" Required="true" Mask="false">3000</Config>
+  <Config Name="Storage" Target="/storage" Default="/mnt/user" Mode="rw" Description="Host path to the root directory of anything you'd like to scan; only subdirectories within this tree can be browsed to" Type="Path" Display="always" Required="true" Mask="false">/mnt/user</Config>
+</Container>
