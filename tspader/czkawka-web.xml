@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>czkawka-web</Name>
-  <Repository>boonsbane/czkawka-web</Repository>
-  <Registry>https://hub.docker.com/r/boonsbane/czkawka-web/</Registry>
+  <Repository>tspader/czkawka-web</Repository>
+  <Registry>https://hub.docker.com/r/tspader/czkawka-web/</Registry>
   <Network>bridge</Network>
   <Support/>
   <Project>https://github.com/tspader/czkawka-web</Project>
